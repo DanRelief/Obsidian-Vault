@@ -1,0 +1,182 @@
+{
+  "main": {
+    "id": "03ef6b5f20a29344",
+    "type": "split",
+    "children": [
+      {
+        "id": "15089ac8bb248007",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "876bfaf56b2a7f50",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "010e17d4c32952f5",
+    "type": "split",
+    "children": [
+      {
+        "id": "310658b9a5486da5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "036fdd5c6149cc31",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "7b4969aac6fb3b46",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ea0adf4cef91cc4d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "629ebb4ed013ed3b",
+    "type": "split",
+    "children": [
+      {
+        "id": "fcd6b74f6f51b6b3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "10787a3247b89c3e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Estrutura de Dados/TAD.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for TAD"
+            }
+          },
+          {
+            "id": "c55552c8e5575a2a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Estrutura de Dados/TAD.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from TAD"
+            }
+          },
+          {
+            "id": "09972ad7515079cc",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7baa04f96de9af9d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Estrutura de Dados/TAD.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of TAD"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "876bfaf56b2a7f50",
+  "lastOpenFiles": [
+    "Estrutura de Dados e Algoritmos/Pilha.md",
+    "Estrutura de Dados e Algoritmos/Referência e Ponteiros.md",
+    "Estrutura de Dados e Algoritmos/Tipo Abstrato de Dados (TAD).md",
+    "Estrutura de Dados e Algoritmos/Recursão e Recorrência.md",
+    "Banco de Dados/Modelagem de Banco de Dados.md",
+    "Estrutura de Dados e Algoritmos/Pasted image 20250826210821.png",
+    "Banco de Dados/Exemplos de sistemas de gerenciamento de banco de dados (SGBD).md",
+    "Banco de Dados",
+    "2025-08-19.md",
+    "Untitled.base",
+    "Estrutura de Dados e Algoritmos"
+  ]
+}
