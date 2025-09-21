@@ -1,4 +1,5 @@
 > Bibliografia: Cormen - Estrutura de Dados (pesquisar)
+
 - Implementada utilizando vetores (uma estrutura linear)
 - Pode ser um TAD
 - Representada por um conjunto de características (no nosso caso, numérico)

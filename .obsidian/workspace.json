@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Banco de Dados/Modelagem de Banco de Dados.md",
+                "file": "Atalho GIT.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Modelagem de Banco de Dados"
+              "title": "Atalho GIT"
             }
           }
         ]
@@ -171,13 +171,16 @@
   },
   "active": "876bfaf56b2a7f50",
   "lastOpenFiles": [
-    "Estrutura de Dados e Algoritmos/Referência e Ponteiros.md",
-    "Estrutura de Dados e Algoritmos/Recursão e Recorrência.md",
-    "Estrutura de Dados e Algoritmos/Pilha.md",
-    "Estrutura de Dados e Algoritmos/Tipo Abstrato de Dados (TAD).md",
-    "Banco de Dados/Modelagem de Banco de Dados.md",
-    "Estrutura de Dados e Algoritmos/Pasted image 20250826210821.png",
+    "Modelo MER - Entidades e Atributos.md",
+    "Atalho GIT.md",
     "Banco de Dados/Exemplos de sistemas de gerenciamento de banco de dados (SGBD).md",
+    "Estrutura de Dados e Algoritmos/Fila (Queue).md",
+    "Estrutura de Dados e Algoritmos/Pilha (Stack).md",
+    "Estrutura de Dados e Algoritmos/Recursão e Recorrência.md",
+    "Banco de Dados/Modelagem de Banco de Dados.md",
+    "Estrutura de Dados e Algoritmos/Referência e Ponteiros.md",
+    "Estrutura de Dados e Algoritmos/Tipo Abstrato de Dados (TAD).md",
+    "Estrutura de Dados e Algoritmos/Pasted image 20250826210821.png",
     "Banco de Dados",
     "2025-08-19.md",
     "Untitled.base",
